@@ -1,0 +1,15 @@
+com/example/orderservice/dto/UpdateOrderStatusRequest.class
+com/example/orderservice/model/OrderStatus.class
+com/example/orderservice/model/Order.class
+com/example/orderservice/mapper/OrderMapper.class
+com/example/orderservice/dto/CreateOrderRequest.class
+com/example/orderservice/service/OrderService.class
+com/example/orderservice/exception/InvalidOrderStatusTransitionException.class
+com/example/orderservice/repository/OrderRepository.class
+com/example/orderservice/dto/OrderResponse.class
+com/example/orderservice/exception/GlobalExceptionHandler.class
+com/example/orderservice/repository/InMemoryOrderRepository.class
+com/example/orderservice/OrderManagementServiceApplication.class
+com/example/orderservice/controller/OrderController.class
+com/example/orderservice/exception/OrderNotFoundException.class
+com/example/orderservice/exception/ApiErrorResponse.class
